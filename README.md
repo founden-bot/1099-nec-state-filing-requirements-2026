@@ -45,7 +45,7 @@ For payments made in 2026, the IRS wants a Form 1099-NEC from **$2,000** paid to
 | [New Jersey](https://www.nj.gov/treasury/taxation/pdf/current/njwt.pdf) | From $1,000 | February 15 |  |
 | [New Mexico](https://realfile.tax.newmexico.gov/FYI-330.pdf) | Never |  |  |
 | [New York](https://www.tax.ny.gov/forms/publications/wt/nys50.htm) | Never |  |  |
-| [North Carolina](https://llcformation.cc/form-1099-nec?utm_source=github&utm_medium=readme&utm_campaign=1099-states) | Not confirmed: ask the state | Not named |  |
+| [North Carolina](https://www.ncdor.gov/taxes-forms/withholding-tax/enc3-frequently-asked-questions) | Only if you held back its income tax | January 31 |  |
 | [North Dakota](https://www.tax.nd.gov/income-tax-withholding) | Only if you held back its income tax | January 31 |  |
 | [Ohio](https://tax.ohio.gov/business/employer-withholding/employer-withholding) | Only if you held back its income tax | January 31 |  |
 | [Oklahoma](https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/other/501.pdf) | From $750 | February 28 | For professional work, by someone who lives in Oklahoma or did the work there. |
