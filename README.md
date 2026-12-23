@@ -72,7 +72,8 @@ Each state's name opens the official page its rule was read on. Dates are as eac
 - A lawyer or a law firm, also when it is a corporation: yes, from $2,000.
 - Any other corporation: no.
 - Anyone you paid by card or through a payment company: no. That company reports it on Form 1099-K.
-- Someone outside the US who did the work there: no. Keep their Form W-8BEN.
+- An American living abroad: yes, like anyone at home. They give you a Form W-9.
+- Someone who is not a US citizen or resident and did the work outside the US: no. Keep their Form W-8BEN.
 
 ## What filing it online costs
 
@@ -81,6 +82,8 @@ Each state's name opens the official page its rule was read on. Dates are as eac
 | Avalara 1099 & W-9 | $3.10 | $15.50 | $31 | $45.90 |
 | efile4Biz | $3.40 | $17 | $34 | $44 |
 | Patriot Software | $20 | $20 | $30 | $30 |
+
+Patriot Software sends state copies only to the states in the IRS's combined filing program. It tells you which states you have to file with yourself, Oregon and Pennsylvania among them.
 
 Prices were read on each service's own page on December 23, 2026. The IRS's own website, IRIS, is free, but its code can take up to 45 days. Online filing for 2026 opens in January 2027. The older FIRE system is closed for it.
 
